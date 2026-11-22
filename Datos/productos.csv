@@ -1,1 +1,6 @@
-
+id_producto,producto,presentacion,unidad_stock,precio_unitario,activo
+P001,Bocaditos chocolate,36,paquete,36000,SI
+P002,Bocaditos fondant,36,paquete,36000,SI
+P003,Bocaditos chocolate,12,paquete,12000,SI
+P004,Bocaditos fondant,12,paquete,12000,SI
+P005,Alfajores maicena,12,paquete,12000,SI
