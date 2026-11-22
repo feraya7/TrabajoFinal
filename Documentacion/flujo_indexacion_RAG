@@ -1,0 +1,7 @@
+Flujo de indexación de conocimiento RAG
+
+Este workflow tiene como objetivo recuperar, procesar e indexar la base de conocimiento comercial de Bosco Di Betulle, almacenada en GitHub.
+
+El documento es dividido en fragmentos y transformado en representaciones vectoriales mediante el modelo de embeddings de Cohere. Posteriormente, la información se almacena en Simple Vector Store de n8n, permitiendo que el agente de inteligencia artificial realice búsquedas semánticas y recupere información relevante para responder las consultas de los clientes.
+
+Este proceso es independiente del flujo de atención al cliente y debe ejecutarse nuevamente cuando se actualice la base de conocimiento o se pierda el contenido almacenado en memoria.
