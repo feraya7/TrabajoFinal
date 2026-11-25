@@ -31,22 +31,22 @@ P03      Bocaditos bañados en chocolate x 12 unidades
 P04      Bocaditos bañados en fondant x 12 unidades
 P05      Alfajores de maicena x 12 unidades
 
-4.1. Equivalencia de bultos
+5. Equivalencia de bultos
 Un bulto de chocolate equivale a seis estuches del producto P03.
 Un bulto de fondant equivale a seis estuches del producto P04.
 Las cantidades de stock representan estuches terminados, no unidades individuales.
 La disponibilidad debe consultarse en Google Sheets.
 Las cantidades de stock son información interna y no deben comunicarse al cliente.
 
-5. Registro de pedidos
+6. Registro de pedidos
 Los clientes pueden solicitar el registro de pedidos mediante el asistente virtual.
 Los pedidos registrados quedan pendientes de validación.
 Verónica es la responsable de confirmar los pedidos y comunicar las fechas de entrega.
 
-6. Consultas de disponibilidad
+7. Consultas de disponibilidad
 La disponibilidad se consulta mediante el sistema de stock actualizado.
 El asistente únicamente informa si existe o no disponibilidad del producto solicitado, sin revelar cantidades de inventario.
 
-7. Consultas que requieren intervención humana
+8. Consultas que requieren intervención humana
 Cuando el asistente no dispone de información suficiente, debe derivar la consulta a Verónica.
 El asistente no puede confirmar pedidos ni prometer fechas de entrega.
