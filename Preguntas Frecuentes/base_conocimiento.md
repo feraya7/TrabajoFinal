@@ -20,18 +20,26 @@ Bocaditos de fondant, estuches 12 unidades: $12.000.
 Bulto por 6 estuches de chocolate: $72.000.
 Bulto por 6 estuches de fondant: $72.000.
 Alfajores de maicena, 12 unidades: $12.000.
-
 Los precios deben verificarse con el catálogo vigente antes de registrar un pedido.
 
-4. Registro de pedidos
+4. Identificación de productos
+Cada producto tiene un identificador único que debe utilizarse para consultar el stock y registrar solicitudes de pedidos.
+Código   Producto
+P01      Bocaditos bañados en chocolate x 36 unidades
+P02      Bocaditos bañados en fondant x 36 unidades
+P03      Bocaditos bañados en chocolate x 12 unidades
+P04      Bocaditos bañados en fondant x 12 unidades
+P05      Alfajores de maicena x 12 unidades
+
+5. Registro de pedidos
 Los clientes pueden solicitar el registro de pedidos mediante el asistente virtual.
 Los pedidos registrados quedan pendientes de validación.
 Verónica es la responsable de confirmar los pedidos y comunicar las fechas de entrega.
 
-5. Consultas de disponibilidad
+6. Consultas de disponibilidad
 La disponibilidad se consulta mediante el sistema de stock actualizado.
 El asistente únicamente informa si existe o no disponibilidad del producto solicitado, sin revelar cantidades de inventario.
 
-6. Consultas que requieren intervención humana
+7. Consultas que requieren intervención humana
 Cuando el asistente no dispone de información suficiente, debe derivar la consulta a Verónica.
 El asistente no puede confirmar pedidos ni prometer fechas de entrega.
