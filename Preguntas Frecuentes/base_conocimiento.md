@@ -31,6 +31,13 @@ P03      Bocaditos bañados en chocolate x 12 unidades
 P04      Bocaditos bañados en fondant x 12 unidades
 P05      Alfajores de maicena x 12 unidades
 
+4.1. Equivalencia de bultos
+Un bulto de chocolate equivale a seis estuches del producto P03.
+Un bulto de fondant equivale a seis estuches del producto P04.
+Las cantidades de stock representan estuches terminados, no unidades individuales.
+La disponibilidad debe consultarse en Google Sheets.
+Las cantidades de stock son información interna y no deben comunicarse al cliente.
+
 5. Registro de pedidos
 Los clientes pueden solicitar el registro de pedidos mediante el asistente virtual.
 Los pedidos registrados quedan pendientes de validación.
