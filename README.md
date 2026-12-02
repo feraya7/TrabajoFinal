@@ -14,7 +14,15 @@ Actualmente, el registro diario de producción se realiza en papel, para luego v
 Uno de los problemas que se presenta es que, cuando se realiza alguna producción fuera del horario habitual de carga, puede ocurrir que alguien se olvide de registrarla. Esto genera diferencias en las planillas de totales de stock semanal.
 Por este motivo, decidí complementar un asistente comercial con un circuito de registro de producción, que permita actualizar el stock directamente mediante un formulario, evitando la doble carga de información y reduciendo la posibilidad de errores humanos.
 
+### 3. Objetivos y alcance del proyecto
+El objetivo principal del proyecto es simplificar y agilizar la gestión de pedidos y el registro diario de producción de la empresa, utilizando las herramientas aprendidas.
 
+Decidi dividir el desarrollo en tres circuitos de trabajo:
+- **Asistente comercial:** Permite atender consultas de clientes, brindar información sobre los productos, consultar su disponibilidad y registrar solicitudes de pedidos para su posterior validación.
+- **Base de conocimiento (RAG):** La incorporación de RAG, permite que el asistente obtenga información propia de la empresa, evitando que las respuestas dependan exclusivamente del conocimiento del modelo de IA.
+- **Gestión de producción y stock:** Esto nos va a permitir registrar la producción diaria mediante un formulario, actualizar automáticamente el stock y mantener un historial de los movimientos realizados, para que el asistente comercial, pueda tener informacion actualizada.
+
+En esta primera etapa decidí mantener la intervención humana en la confirmación definitiva de los pedidos. El asistente registra las solicitudes, pero no confirma fechas de entrega, reserva ni descuenta mercadería del stock. Con esto busco complementar el trabajo de las personas y no reemplazar su capacidad de decisión.
 
 
 
