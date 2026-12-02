@@ -24,7 +24,61 @@ Decidi dividir el desarrollo en tres circuitos de trabajo:
 
 En esta primera etapa decidí mantener la intervención humana en la confirmación definitiva de los pedidos. El asistente registra las solicitudes, pero no confirma fechas de entrega, reserva ni descuenta mercadería del stock. Con esto busco complementar el trabajo de las personas y no reemplazar su capacidad de decisión.
 
+### 4. Arquitectura y funcionamiento de la solución
 
+Para el desarrollo del proyecto decidí integrar los tres circuitos dentro de un mismo workflow, diferenciándolos mediante colores y notas descriptivas para facilitar su identificación y mantenimiento.
+
+4.1. Arquitectura general
+
+![Arquitectura general del workflow](Documentacion/Capturas/35_Workflow_Arquitectura_Final.png)
+
+4.2. Asistente comercial
+
+![Asistente comercial](Documentacion/Capturas/36_Workflow_Asistente_Comercial.png)
+
+
+Para la implementación del asistente comercial utilicé Telegram como canal de comunicación con los clientes.
+
+Si bien actualmente la empresa trabaja con WhatsApp, para el desarrollo y las pruebas del proyecto decidí utilizar Telegram por su facilidad de implementación.
+
+El asistente recibe las consultas de los clientes y mediante un agente de IA, determina qué herramientas debe utilizar para responder o realizar una operación.
+
+#### Las principales funcionalidades son:
+
+- Responder consultas comerciales.
+- Validar los datos del cliente.
+- Consultar la disponibilidad de productos.
+- Registrar solicitudes de pedidos en Google Sheets.
+- Informar al cliente ante inconvenientes técnicos.
+- 
+#### 4.3. Indexación de la base de conocimiento (RAG)
+
+Para que el asistente pueda responder consultas relacionadas específicamente con la empresa, incorporé una base de conocimiento almacenada en GitHub.
+
+##### 4.3.1. Diseño del circuito de indexación
+
+Antes de implementar este circuito en n8n, realicé un diagrama para comprender mejor el funcionamiento y la relación entre los distintos componentes del RAG.
+
+![Diagrama de implementación RAG](Documentacion/Diagrama%20Implementacion%20RAG.png)
+
+##### 4.3.2. Implementación en n8n
+
+![Indexación RAG](Documentacion/Capturas/Workflow_Indexacion_RAG_37.png)
+
+El funcionamiento del circuito es el siguiente:
+
+- Inicio manual del proceso de indexación.
+- Obtención del archivo base_conocimiento.md desde GitHub mediante HTTP Request.
+- Preparación del documento mediante Default Data Loader.
+- División del texto en fragmentos de 500 caracteres, con una superposición de 100 caracteres.
+- Generación de embeddings mediante Cohere.
+- Almacenamiento de los documentos y sus vectores mediante Simple Vector Store.
+
+Una vez finalizada la indexación, el agente de IA puede consultar esta información mediante la herramienta RAG incorporada al asistente comercial.
+
+La indexación se realiza manualmente cuando se necesita cargar o actualizar la información de la empresa.
+
+Una de las limitaciones de esta implementación es que el almacenamiento vectorial se realiza en memoria, por lo que puede ser necesario volver a ejecutar la indexación.
 
 
 
