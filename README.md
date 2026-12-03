@@ -105,40 +105,24 @@ De esta manera, el stock actualizado queda disponible para las consultas que rea
 
 Para este circuito decidí no utilizar inteligencia artificial, ya que las operaciones pueden resolverse mediante reglas, condiciones y cálculos previamente definidos.
 
+### 5. Justificación del ROI
 
-YA ESTABA ESTO
-# TrabajoFinal
+Actualmente se reciben aproximadamente 30 pedidos semanales, cuya gestión demanda entre 10 y 15 minutos por pedido. Con esta automatización, estimo que ese tiempo podría reducirse a 5 minutos, ya que algunas tareas deberán seguir realizándose en forma manual.
 
-Trabajo Practivo Final - Carrera Ai AUtomation - Coderhouse - Noviembre 2026
+Tomando en cuenta también la carga diaria de producción y el control semanal de stock, estaríamos hablando de un ahorro aproximado de 225 horas anuales.
 
-## Tecnologías utilizadas
-* Lenguaje o framework 1
-* Lenguaje o framework 2
+Considerando un costo aproximado de $15.000 por hora de trabajo administrativo, esto representaría unos $3.375.000 al año.
 
-## Instalación
+Para el desarrollo de este proyecto, estime una dedicación de 50 horas de trabajo y una vez implementado, unas 2 horas mensuales de mantenimiento. Sin tener en cuenta mejoras y nuevas funcionalidades.
 
-1. Clona este repositorio en tu máquina local:
-   ```bash
-   git clone https://github.com
-   ```
-2. Entra a la carpeta del proyecto:
-   ```bash
-   cd nombre-del-proyecto
-   ```
-3. Instala las dependencias necesarias:
-   ```bash
-   npm install
-   ```
+En cuanto a los servicios utilizados, actualmente el único costo previsto es el de n8n Cloud (USD 20 mensuales), siempre y cuando podamos mantenernos dentro de los límites gratuitos de los demás servicios, dado que el volumen no es considerable.
 
-## Uso
-Explica brevemente cómo iniciar la aplicación o muestra un ejemplo de ejecución.
+Teniendo en cuenta estos valores, el costo total del primer año sería de aproximadamente $1.500.000, con un ROI estimado del 125 % y una recuperación de la inversión inicial en 3 o 4 meses.
 
-## Carpetas del sistema
-1. productos.csv (Es el catálogo maestro. Cada producto tiene un código único, presentación y precio)
-2. stock.csv (Contiene el stock inicial de cada producto. Después, el stock disponible se calcula a partir de ese valor y de los movimientos registrados.)
-3. movimientos.csv (Registra las entradas por producción, las salidas por pedidos confirmados y los ajustes.)
-4. pedidos.csv (Registra los pedidos recibidos desde Telegram, incluso aquellos que todavía no fueron confirmados.)
-5. base_conocimiento.md (Informacion general de la empresa)
+Obviamente, esto dependerá del grado de utilización de la automatización, del ahorro real de tiempo y de los costos de los servicios a futuro. Para que el proyecto resulte rentable durante el primer año, deberíamos superar las 100 horas de ahorro.
+
+Además del beneficio económico, considero importante la reducción de errores humanos y la posibilidad de brindar atención al cliente fuera del horario habitual de trabajo, ya que el agente estaria operatuvo 24/7.
+
 
 ## Autor
 * **Tu Nombre** - [Perfil de GitHub](https://github.com)
