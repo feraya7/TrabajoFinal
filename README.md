@@ -9,7 +9,7 @@ Elegí el modelo de negocio de Bosco Di Betulle para desarrollar mi trabajo fina
 Actualmente, los pedidos se reciben y gestionan manualmente a través de WhatsApp. Nuestros principales clientes son distribuidoras y comercios de gran tamaño.
 Considero que incorporar una automatización que permita a los clientes realizar consultas sobre productos, verificar su disponibilidad y registrar solicitudes de pedidos sería sumamente ventajoso para la empresa, reduciendo las tareas administrativas repetitivas.
 
-**Gestión de producción y stock**
+**Gestión de producción y stock:**
 Actualmente, el registro diario de producción se realiza en papel, para luego volcar esa información en una planilla.
 Uno de los problemas que se presenta es que, cuando se realiza alguna producción fuera del horario habitual de carga, puede ocurrir que alguien se olvide de registrarla. Esto genera diferencias en las planillas de totales de stock semanal.
 Por este motivo, decidí complementar un asistente comercial con un circuito de registro de producción, que permita actualizar el stock directamente mediante un formulario, evitando la doble carga de información y reduciendo la posibilidad de errores humanos.
