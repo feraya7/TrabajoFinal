@@ -123,6 +123,23 @@ Obviamente, esto dependerá del grado de utilización de la automatización, del
 
 Además del beneficio económico, considero importante la reducción de errores humanos y la posibilidad de brindar atención al cliente fuera del horario habitual de trabajo, ya que el agente estaria operatuvo 24/7.
 
+### 6. Modelo Local o Nube 
+Inicialmente, pensé en implementar este proyecto en forma local, utilizando n8n con Docker. De esta manera tendría un mayor control sobre la infraestructura y la privacidad de la información.
 
-## Autor
-* **Tu Nombre** - [Perfil de GitHub](https://github.com)
+Este proyecto tiene potencial de crecimiento en funcionalidad, pero para poder implementar modelos de IA en forma local, necesitaría contar con hardware lo suficientemente potente para brindar una respuesta ágil y rápida al cliente.
+
+Además, tendría que contar con una conectividad estable, infraestructura de respaldo y preferentemente, salidas a internet redundantes.
+
+La falta de disponibilidad es una contra enorme en el trato con el cliente.
+
+Si bien en este proyecto se manejan datos personales de clientes e información comercial, no existen requerimientos específicos que obliguen a realizar una implementación local.
+
+Por estos motivos, considero que la mejor alternativa en cuanto a costo/beneficio para este proyecto es utilizar una infraestructura en la nube, que permita brindar atención al cliente las 24 horas y escalar de acuerdo a las necesidades del negocio, sin realizar una inversión inicial en hardware.
+
+En cuanto al modelo de IA, opté por utilizar GPT-OSS-120B a través de Groq, teniendo en cuenta que su velocidad de respuesta era suficiente para este modelo y permitiendo además trabajar inicialmente sin costo.
+
+Para la implementación del RAG, utilicé el modelo de embeddings multilingüe de Cohere, adecuado para trabajar con nuestra base de conocimiento en castellano.
+
+Obviamente, esta elección deberá reevaluarse en función del crecimiento del negocio, los límites de consumo de los servicios gratuitos y la dependencia de proveedores externos.
+
+
