@@ -142,4 +142,11 @@ Para la implementación del RAG, utilicé el modelo de embeddings multilingüe d
 
 Obviamente, esta elección deberá reevaluarse en función del crecimiento del negocio, los límites de consumo de los servicios gratuitos y la dependencia de proveedores externos.
 
+### 7. Justificación del uso de un AI Agent
+
+Si bien parte de este proceso podría resolverse utilizando nodos simples de IA, decidí utilizar un AI Agent debido a la dinámica que puede tener una conversación con un cliente. El agente debe interpretar la intención del cliente, decidir qué herramientas utilizar y en función de los resultados obtenidos, determinar cómo continuar con la operación.
+
+Resolver esta misma dinámica mediante nodos simples de IA implicaría definir previamente una mayor cantidad de condiciones y caminos dentro del workflow.
+
+Por el contrario, para el circuito de producción y actualización de stock, no consideré necesario utilizar IA, ya que se trata de un proceso que responde a reglas previamente establecidas.
 
