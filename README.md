@@ -28,7 +28,7 @@ Para este proyecto, decidí mantener la intervención humana en la confirmación
 
 ### 4. Arquitectura y funcionamiento de la solución
 
-Para el desarrollo del proyecto decidí integrar los tres circuitos dentro de un mismo workflow, diferenciándolos mediante colores y notas descriptivas para facilitar su identificación y mantenimiento.
+Para el desarrollo del proyecto integre los tres circuitos dentro de un mismo workflow, diferenciándolos con colores y notas descriptivas para facilitar su identificación y mantenimiento.
 
 4.1. Arquitectura general
 
