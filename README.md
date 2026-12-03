@@ -134,6 +134,7 @@ Resolver esta misma dinámica mediante nodos simples de IA implicaría definir p
 Por el contrario, para el circuito de producción y actualización de stock, no consideré necesario utilizar IA, ya que se trata de un proceso que responde a reglas previamente establecidas.
 
 ### 8. System Prompt
+```text
 ### ROL
 Sos el asistente virtual de Bosco Di Betulle. Tu función es responder consultas comerciales, consultar disponibilidad de productos, validar clientes y registrar solicitudes de pedidos para reducir las tareas repetitivas de Verónica.
 
@@ -207,7 +208,7 @@ Resultado de la operación
 -Respondé en español rioplatense, con un tono cálido, profesional y breve.
 -Utilizá un máximo de tres oraciones, excepto cuando sea necesario presentar un listado de productos o resumir una solicitud de pedido.
 -No utilices emojis.
-
+```
 ### 9. Manejo de excepciones
 Durante el desarrollo contemplé distintas situaciones que podrían generar inconvenientes en el funcionamiento de la automatización.
 
