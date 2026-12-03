@@ -217,3 +217,27 @@ Durante el desarrollo contemplé distintas situaciones que podrían generar inco
 
 En este último caso, decidí utilizar un estado PENDIENTE para el registro del movimiento, que pasa a PROCESADO una vez finalizada correctamente la actualización del stock. Esto permite identificar operaciones que podrían haber quedado incompletas.
 
+## 10. Evidencias de funcionamiento
+A continuación, se presentan algunas capturas de las pruebas realizadas durante el desarrollo del proyecto.
+
+### 10.1. Ejecución del AI Agent con RAG
+
+![Ejecución RAG](Documentacion/Capturas/04_ejecucion_Agent_RAG.png)
+
+### 10.2. Solicitud de pedido mediante Telegram
+
+![Solicitud de pedido](Documentacion/Capturas/10_Prueba_1_Telegram_realizar_pedido.png)
+
+### 10.3. Registro de pedidos en Google Sheets
+
+![Registro de pedidos](Documentacion/Capturas/09_Prueba%202%20registro%20de%20pedido.png)
+
+### 10.4. Ejecución exitosa del circuito de producción
+
+![Circuito de producción](Documentacion/Capturas/31_Produccion_Prueba_Integral_Final_Workflow.png)
+
+### 10.5. Actualización de stock
+
+![Actualización de stock](Documentacion/Capturas/33_Produccion_Prueba_Integral_Final_Stock.png)
+
+Las demás capturas correspondientes a las pruebas realizadas durante el desarrollo se encuentran disponibles en la carpeta [Documentacion/Capturas](Documentacion/Capturas).
