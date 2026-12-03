@@ -38,20 +38,9 @@ Para el desarrollo del proyecto decidí integrar los tres circuitos dentro de un
 
 ![Asistente comercial](Documentacion/Capturas/36_Workflow_Asistente_Comercial.png)
 
+Actualmente la empresa trabaja con WhatsApp, pero para este proyecto decidí utilizar Telegram por su facilidad de implementación.
 
-Para la implementación del asistente comercial utilicé Telegram como canal de comunicación con los clientes.
-
-Si bien actualmente la empresa trabaja con WhatsApp, para el desarrollo y las pruebas del proyecto decidí utilizar Telegram por su facilidad de implementación.
-
-El asistente recibe las consultas de los clientes y mediante un agente de IA, determina qué herramientas debe utilizar para responder o realizar una operación.
-
-#### Las principales funcionalidades son:
-
-- Responder consultas comerciales.
-- Validar los datos del cliente.
-- Consultar la disponibilidad de productos.
-- Registrar solicitudes de pedidos en Google Sheets.
-- Informar al cliente ante inconvenientes técnicos.
+El asistente recibe las consultas de los clientes y mediante un agente de IA, determina qué herramientas utilizar para responder consultas, validar clientes, verificar disponibilidad de stock o registrar solicitudes de pedidos en Google Sheets.
   
 #### 4.3. Indexación de la base de conocimiento (RAG)
 
