@@ -50,7 +50,7 @@ El asistente recibe las consultas de los clientes y mediante un agente de IA, de
 - Consultar la disponibilidad de productos.
 - Registrar solicitudes de pedidos en Google Sheets.
 - Informar al cliente ante inconvenientes técnicos.
-- 
+  
 #### 4.3. Indexación de la base de conocimiento (RAG)
 
 Para que el asistente pueda responder consultas relacionadas específicamente con la empresa, incorporé una base de conocimiento almacenada en GitHub.
@@ -63,7 +63,7 @@ Antes de implementar este circuito en n8n, realicé un diagrama para comprender 
 
 ##### 4.3.2. Implementación en n8n
 
-![Indexación RAG](Documentacion/Capturas/Workflow_Indexacion_RAG_37.png)
+![Indexación RAG](Documentacion/Capturas/37_Workflow_Indexacion_RAG.png)   
 
 El funcionamiento del circuito es el siguiente:
 
@@ -80,6 +80,30 @@ La indexación se realiza manualmente cuando se necesita cargar o actualizar la 
 
 Una de las limitaciones de esta implementación es que el almacenamiento vectorial se realiza en memoria, por lo que puede ser necesario volver a ejecutar la indexación.
 
+#### 4.4. Gestión de producción y stock
+
+![Gestión de producción y stock](Documentacion/Capturas/38_Workflow_Produccion_Stock.png)
+
+Para resolver la problemática del registro diario de producción, desarrollé un formulario web que permite ingresar los datos directamente desde una computadora de la empresa, sin necesidad de tener acceso a las planillas de Google Sheets.
+
+El acceso al formulario está protegido mediante Basic Auth.
+
+Los datos que se solicitan son:
+
+- Fecha de producción.
+- Producto.
+- Cantidad de estuches producidos.
+- Número de lote.
+- Fecha de vencimiento.
+- Observaciones (opcional).
+
+El circuito valida los datos ingresados, verifica la existencia del producto y controla que el movimiento no haya sido registrado anteriormente.
+
+Una vez realizadas estas validaciones, registra el movimiento de producción, actualiza el stock y deja constancia de la operación en una planilla de movimientos, permitiendo mantener un historial de la producción.
+
+De esta manera, el stock actualizado queda disponible para las consultas que realiza el asistente comercial.
+
+Para este circuito decidí no utilizar inteligencia artificial, ya que las operaciones pueden resolverse mediante reglas, condiciones y cálculos previamente definidos.
 
 
 YA ESTABA ESTO
