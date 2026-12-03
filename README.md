@@ -208,3 +208,12 @@ Resultado de la operación
 -Utilizá un máximo de tres oraciones, excepto cuando sea necesario presentar un listado de productos o resumir una solicitud de pedido.
 -No utilices emojis.
 
+### 9. Manejo de excepciones
+Durante el desarrollo contemplé distintas situaciones que podrían generar inconvenientes en el funcionamiento de la automatización.
+
+- **Mensaje no válido:** Si el cliente envía un audio en lugar de texto, el asistente le solicita que realice su consulta por escrito.
+- **Error del servicio de IA:** Ante un inconveniente técnico, se informa al cliente y se deriva la consulta a Verónica.
+- **Error en la actualización de producción:** Ante una falla durante el registro de producción o la actualización del stock, se informa al usuario que no debe repetir la carga hasta verificar el estado del movimiento.
+
+En este último caso, decidí utilizar un estado PENDIENTE para el registro del movimiento, que pasa a PROCESADO una vez finalizada correctamente la actualización del stock. Esto permite identificar operaciones que podrían haber quedado incompletas.
+
