@@ -84,12 +84,10 @@ Mediante este formulario se ingresan los siguientes datos:
 - Fecha de vencimiento.
 - Observaciones (opcional).
 
-El circuito valida los datos ingresados, controla que el producto exista y que el movimiento no haya sido registrado anteriormente. 
-
-Una vez realizadas estas validaciones, actualiza el stock y registra el movimiento de producción, permitiendo que el asistente comercial disponga de información actualizada.
+El circuito valida los datos ingresados, controla que el producto exista y que el movimiento no haya sido registrado anteriormente.
+Una vez realizadas estas validaciones, registra el movimiento de producción, actualiza el stock y marca el movimiento como PROCESADO, permitiendo que el asistente comercial disponga de información actualizada.
 
 ### 5. Justificación del ROI
-
 Actualmente se reciben aproximadamente 30 pedidos semanales, cuya gestión demanda entre 10 y 15 minutos por pedido. Con esta automatización, estimo que ese tiempo podría reducirse a 5 minutos, ya que algunas tareas deberán seguir realizándose en forma manual.
 
 Tomando en cuenta también la carga diaria de producción y el control semanal de stock, estaríamos hablando de un ahorro aproximado de 225 horas anuales.
