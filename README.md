@@ -65,9 +65,7 @@ El funcionamiento del circuito es el siguiente:
 - Generación de embeddings mediante Cohere.
 - Almacenamiento de los documentos y sus vectores mediante Simple Vector Store.
 
-Una vez finalizada la indexación, el agente de IA puede consultar esta información mediante la herramienta RAG incorporada al asistente comercial.
-
-La indexación se realiza manualmente cuando se necesita cargar o actualizar la información de la empresa.
+Una vez finalizada la indexación, el agente de IA puede consultar esta información mediante la herramienta RAG incorporada al asistente comercial. La indexación se realiza manualmente cuando se necesita cargar o actualizar la información de la empresa.
 
 Una de las limitaciones de esta implementación es que el almacenamiento vectorial se realiza en memoria, por lo que puede ser necesario volver a ejecutar la indexación.
 
@@ -75,11 +73,9 @@ Una de las limitaciones de esta implementación es que el almacenamiento vectori
 
 ![Gestión de producción y stock](Documentacion/Capturas/38_Workflow_Produccion_Stock.png)
 
-Para resolver la problemática del registro diario de producción, desarrollé un formulario web que permite ingresar los datos directamente desde una computadora de la empresa, sin necesidad de tener acceso a las planillas de Google Sheets.
+Para simplificar el registro diario de producción, desarrollé un formulario web protegido mediante Basic Auth, que permite realizar la carga sin necesidad de acceder a las planillas de Google Sheets.
 
-El acceso al formulario está protegido mediante Basic Auth.
-
-Los datos que se solicitan son:
+Mediante este formulario se ingresan los siguientes datos:
 
 - Fecha de producción.
 - Producto.
@@ -88,13 +84,9 @@ Los datos que se solicitan son:
 - Fecha de vencimiento.
 - Observaciones (opcional).
 
-El circuito valida los datos ingresados, verifica la existencia del producto y controla que el movimiento no haya sido registrado anteriormente.
+El circuito valida los datos ingresados, controla que el producto exista y que el movimiento no haya sido registrado anteriormente. 
 
-Una vez realizadas estas validaciones, registra el movimiento de producción, actualiza el stock y deja constancia de la operación en una planilla de movimientos, permitiendo mantener un historial de la producción.
-
-De esta manera, el stock actualizado queda disponible para las consultas que realiza el asistente comercial.
-
-Para este circuito decidí no utilizar inteligencia artificial, ya que las operaciones pueden resolverse mediante reglas, condiciones y cálculos previamente definidos.
+Una vez realizadas estas validaciones, actualiza el stock y registra el movimiento de producción, permitiendo que el asistente comercial disponga de información actualizada.
 
 ### 5. Justificación del ROI
 
