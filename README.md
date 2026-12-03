@@ -5,7 +5,7 @@
 Elegí el modelo de negocio de Bosco Di Betulle para desarrollar mi trabajo final, ya que trabajo en la empresa y me pareció una oportunidad para aplicar los conocimientos adquiridos durante el curso, aportando simplicidad y velocidad en la administración de pedidos y en la gestión diaria del stock.
 
 ### 2. Problemática actual
-**Gestión de pedidos: **
+**Gestión de pedidos:**
 Actualmente, los pedidos se reciben y gestionan manualmente a través de WhatsApp. Nuestros principales clientes son distribuidoras y comercios de gran tamaño.
 Considero que incorporar una automatización que permita a los clientes realizar consultas sobre productos, verificar su disponibilidad y registrar solicitudes de pedidos sería sumamente ventajoso para la empresa, reduciendo las tareas administrativas repetitivas.
 
