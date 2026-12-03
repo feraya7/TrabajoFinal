@@ -98,7 +98,7 @@ Considerando un costo aproximado de $15.000 por hora de trabajo administrativo, 
 
 Para el desarrollo de este proyecto, estime una dedicación de 50 horas de trabajo y una vez implementado, unas 2 horas mensuales de mantenimiento. Sin tener en cuenta mejoras y nuevas funcionalidades.
 
-En cuanto a los servicios utilizados, actualmente el único costo previsto es el de n8n Cloud (USD 20 mensuales), siempre y cuando podamos mantenernos dentro de los límites gratuitos de los demás servicios, dado que el volumen no es considerable.
+En cuanto a los servicios utilizados, actualmente el único costo previsto es el de n8n Cloud (USD 20 mensuales), siempre y cuando podamos mantenernos dentro de los límites gratuitos de los demás servicios, dado que el volumen no es considerable. (Para esta estimación consideré un tipo de cambio de $1.640 por dólar.)
 
 Teniendo en cuenta estos valores, el costo total del primer año sería de aproximadamente $1.500.000, con un ROI estimado del 125 % y una recuperación de la inversión inicial en 3 o 4 meses.
 
